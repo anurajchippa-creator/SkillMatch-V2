@@ -44,9 +44,9 @@ Browser (HTML / CSS / JavaScript)  ──►  Supabase
 
 | Layer | Technology |
 |---|---|
-| Frontend | HTML5, CSS3, vanilla JavaScript (no framework, no build step) |
+| Frontend | HTML5, CSS3,JavaScript|
 | Backend / Database | Supabase: PostgreSQL, Auth, Row Level Security, SQL functions |
-| Hosting | Vercel (any static host works) |
+| Hosting | Vercel |
 | Version control | Git + GitHub |
 
 ---
