@@ -8,7 +8,7 @@ A web app where **students prove their skills with tests** and **faculty match t
 
 Version 2 of my Project-Based Learning (PBL) project for the Java course. Version 1 was Java Swing + Spring Boot + MySQL. Version 2 is rebuilt as a website with **HTML, CSS and JavaScript** on **Supabase (PostgreSQL)**, so it can be deployed for free and opened in any browser.
 
-| 🌐 **Live site** |https://skillmatch-v2.vercel.app|
+| 🌐 **Live site** : https://skillmatch-v2.vercel.app 
 
 ## Features
 
